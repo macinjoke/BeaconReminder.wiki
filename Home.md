@@ -1,1 +1,5 @@
-Welcome to the BeaconReminder wiki!
+# 8/31
+
+- ひとつのまとまったタスクがある場合はpull requestする
+- 本人がいなくても処理できる業務があるとメリットが減るかも?
+- テスト環境 (実機/仮の画面をつくり、受信ロジックのみpull)
